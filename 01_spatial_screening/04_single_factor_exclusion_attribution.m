@@ -40,7 +40,9 @@ factors = {
     '90th percentile wind speed',   fail_max(double(CF.wind_speed_annual_90th(mask)), 7.71),               fail_max(double(CF.wind_speed_annual_90th(mask)), 7.69);
     'Annual mean wind speed',       fail_max(double(CF.wind_speed_annual_mean(mask)), 4.75),               fail_max(double(CF.wind_speed_annual_mean(mask)), 4.74);
     'Distance to transmission grid',fail_max(double(CF.grid_distance(mask)), 9.04),                        fail_max(double(CF.grid_distance(mask)), 6.11);
-    'Annual mean surface pressure', fail_range(double(CF.pressure_annual_mean(mask)), 87098.50, 101650.0), fail_range(double(CF.pressure_annual_mean(mask)), 99647.10, 101283.0);
+    'Annual mean surface pressure', fail_range(double(CF.pressure_annual_mean(mask)), 87047.95, 101591.16), fail_range(double(CF.pressure_annual_mean(mask)), 99593.22, 101289.01);
+    'Annual maximum surface pressure', fail_range(double(CF.pressure_annual_max(mask)), 88748.14, 104196.45), fail_range(double(CF.pressure_annual_max(mask)), 101797.79, 103765.79);
+    'Annual minimum surface pressure', fail_range(double(CF.pressure_annual_min(mask)), 85217.92, 99216.62),  fail_range(double(CF.pressure_annual_min(mask)), 97319.77, 98976.30);
     'Infrastructural accessibility',fail_max(acc_hr, 1.27),                                                fail_max(acc_hr, 0.59);
     'Annual maximum wind speed',    fail_max(double(CF.wind_speed_annual_max(mask)), 11.82),               fail_max(double(CF.wind_speed_annual_max(mask)), 11.81);
 };

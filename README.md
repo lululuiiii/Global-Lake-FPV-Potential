@@ -40,7 +40,8 @@ All gridded meteorological (`SWGDN`, `PS`, `U2M`, `V2M`), lake mixed-layer tempe
    - Add **PV_LIB Toolbox for MATLAB** to the MATLAB path.
    - `01_decompose_GHI_to_DNI_DHI_2024.m` → decomposes hourly GHI (`SWGDN`) into `DNI` and `DHI` via `pvl_disc`.
    - `02_run_batch_PVpowerAC_2024.m` → invokes `PVpowerAC_2024.m` in parallel across all 8,784 hourly files of 2024.
-   - `03_validate_30_operational_sites.m` → validates simulated annual yields against 30 operational FPV plants (`PR = 0.78`) and exports climate-stratified error statistics.
+   - `03_aggregate_annual_potential_and_CF.m` → aggregates 8,784 hourly AC outputs into `Annual_AC_Wh_2024.mat` and computes capacity factors.
+   - `04_validate_30_operational_sites.m` → validates simulated annual yields against 30 operational FPV plants (`PR = 0.78`) and exports climate-stratified error statistics.
 3. **Visualization & Sensitivity (`03_sensitivity_and_figures/`)**
    - `plot_Fig4_regional_pie.m` → generates Fig. 4.
    - `plot_FigS2_sensitivity_tornado.m` → generates Supplementary Fig. 2.

@@ -39,6 +39,8 @@ w_mean = double(F.wind_speed_annual_mean(:));   % m/s
 w_max  = double(F.wind_speed_annual_max(:));    % m/s
 w_p90  = double(F.wind_speed_annual_90th(:));   % m/s
 p_mean = double(F.pressure_annual_mean(:));     % Pa
+p_max  = double(F.pressure_annual_max(:));      % Pa
+p_min  = double(F.pressure_annual_min(:));      % Pa
 d_grid = double(F.grid_distance(:));            % km
 acc_raw = double(F.accessibility(:));           % minutes (converted to hours below)
 d_pa   = double(F.protected_distance(:));       % m
@@ -65,7 +67,9 @@ var_defs = {
     'Wind Loads and Atmospheric Pressure Constraints', 'Annual Mean Wind Speed (m/s)',     'wind_speed_annual_mean',  w_mean;
     'Wind Loads and Atmospheric Pressure Constraints', 'Annual Maximum Wind Speed (m/s)',  'wind_speed_annual_max',   w_max;
     'Wind Loads and Atmospheric Pressure Constraints', '90th percentile wind speed (m/s)', 'wind_speed_annual_90th',  w_p90;
-    'Wind Loads and Atmospheric Pressure Constraints', 'Mean annual pressure (Pa)',        'pressure_annual_mean',    p_mean;
+    'Wind Loads and Atmospheric Pressure Constraints', 'Annual mean surface pressure (Pa)',    'pressure_annual_mean',    p_mean;
+    'Wind Loads and Atmospheric Pressure Constraints', 'Annual maximum surface pressure (Pa)', 'pressure_annual_max',     p_max;
+    'Wind Loads and Atmospheric Pressure Constraints', 'Annual minimum surface pressure (Pa)', 'pressure_annual_min',     p_min;
     'Infrastructure and Distance',                  'Distance to grid (km)',               'grid_distance',           d_grid;
     'Infrastructure and Distance',                  'Accessibility (h)',                   'accessibility_hr',        acc_hr;
     'Ecological Avoidance Constraints',             'Distance to protected areas (m)',     'protected_distance',      d_pa;
