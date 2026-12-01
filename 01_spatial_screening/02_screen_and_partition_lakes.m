@@ -291,11 +291,11 @@ T_ctry = sortrows(table(ctry_names, ctry_area, ctry_area/clipped_total_area*100,
     'VariableNames', {'Country', 'Area_km2', 'Share_pct'}), 'Area_km2', 'descend');
 T_top10 = T_ctry(1:min(10, height(T_ctry)), :);
 
-writetable(T_cont, fullfile(out_dir, 'Fig4_Continent_Summary.xlsx'));
-writetable(T_ctry, fullfile(out_dir, 'Fig5_Country_Summary.xlsx'));
+writetable(T_cont, fullfile(out_dir, 'Fig3a_Continent_Summary.xlsx'));
+writetable(T_ctry, fullfile(out_dir, 'Fig3b_Country_Summary.xlsx'));
 
-%% 7. Export publication-ready Fig. 5 (Top 10 countries, Times New Roman 10.5 pt, 600 DPI)
-fprintf('[6/6] Exporting Fig. 5 (600 DPI PNG + vector PDF)...\n');
+%% 7. Export publication-ready Fig. 3b (Top 10 countries, Times New Roman 10.5 pt, 600 DPI)
+fprintf('[6/6] Exporting Fig. 3b (600 DPI PNG + vector PDF)...\n');
 FS = 10.5;
 fig5 = figure('Units', 'centimeters', 'Position', [4, 4, 16.0, 10.2], 'Color', 'w');
 ax5  = axes(fig5);
@@ -321,8 +321,8 @@ for i = 1:numel(x5)
         'FontWeight', 'bold', 'VerticalAlignment', 'middle');
 end
 
-exportgraphics(fig5, fullfile(out_dir, 'Fig5_Top10_Countries.png'), 'Resolution', 600);
-exportgraphics(fig5, fullfile(out_dir, 'Fig5_Top10_Countries.pdf'), 'ContentType', 'vector');
+exportgraphics(fig5, fullfile(out_dir, 'Fig3b_Top10_Countries.png'), 'Resolution', 600);
+exportgraphics(fig5, fullfile(out_dir, 'Fig3b_Top10_Countries.pdf'), 'ContentType', 'vector');
 fprintf('Done. Outputs saved to: %s\n', out_dir);
 
 function str = fmt_int(val)
