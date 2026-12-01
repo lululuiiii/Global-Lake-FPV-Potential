@@ -1,6 +1,6 @@
 # Global Technical Potential of Lake-Based Floating Photovoltaics (FPV)
 
-This repository contains the core MATLAB workflow for empirical threshold inversion from 554 operational FPV projects, nested spatial suitability screening of 1.42 million HydroLAKES water bodies, transboundary lake partitioning, solar irradiance decomposition (DISC model), hourly thermodynamic-electrical PVLIB simulations, 30-site operational validation, and sensitivity visualization in *"Over 99% of global lake-based floating photovoltaic potential remains undeveloped"*.
+This repository contains the core MATLAB workflow for empirical threshold inversion from 554 operational FPV projects, nested spatial suitability screening of 1.42 million HydroLAKES water bodies, transboundary lake partitioning, solar irradiance decomposition (DISC model), hourly thermodynamic-electrical PVLIB simulations, 30-site operational validation, and sensitivity visualization in *"Global floating photovoltaics tap less than 1% of inland lake technical potential"*.
 
 ## Requirements
 - **MATLAB** (R2022b or later) with the **Mapping Toolbox**, **Statistics and Machine Learning Toolbox**, and **Parallel Computing Toolbox**
